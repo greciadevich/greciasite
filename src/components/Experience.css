@@ -1,0 +1,78 @@
+.experience-section {
+  padding: 100px 0;
+  background-color: #000;
+  color: white;
+  text-align: center;
+}
+
+.experience-header p {
+  color: #ddd;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.experience-header h2 {
+  color: #E8AE8A;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-weight: 700;
+
+}
+
+.experience-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.exp-card {
+  background-color: #111;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 30px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s, background 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.exp-card:hover {
+  transform: translateY(-5px);
+  background-color: #1a1a1a;
+}
+
+.exp-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-list li {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #ddd;
+}
+
+.exp-card::before {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  background: radial-gradient(circle at center, rgba(255, 225, 190, 0.2), transparent 60%);
+  top: -25%;
+  left: -25%;
+  z-index: -1;
+  border-radius: inherit;
+}

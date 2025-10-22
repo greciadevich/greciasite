@@ -1,0 +1,14 @@
+:root {
+  --section-width: 1600px;
+}
+
+.section-wrapper {
+  display: flex;
+  max-width: var(--section-width);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+}
